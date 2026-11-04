@@ -1,5 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import SocialMediaIcons from "./SocialMediaIcons";
 
 const footerNavLinks = [
   { name: "About Stacey Soans", path: "/about-stacey-soans" },
@@ -26,6 +27,12 @@ export const Footer: React.FC = () => {
             <p className="text-sm sm:text-base text-stone-700 leading-relaxed max-w-xl">
               A comprehensive digital resource covering Stacey Soans and her professional work across Human Resources, professional golf, authorship and professional modelling, including publications and media.
             </p>
+            <div className="pt-2">
+              <SocialMediaIcons
+                className="flex items-center gap-3"
+                iconClassName="w-4 h-4 text-stone-600 hover:text-stone-950"
+              />
+            </div>
           </div>
 
           {/* Navigation Links */}

@@ -24,14 +24,8 @@ export const HomePage: React.FC = () => {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
           {/* Pillar 1: Human Resources */}
-          <div className="flex flex-col bg-white border border-stone-300 p-6 sm:p-8 rounded-sm shadow-sm hover:border-stone-400 transition-colors">
+          <div className="flex flex-col bg-white border border-stone-300 border-t-2 border-t-stone-900 p-6 sm:p-8 rounded-sm shadow-sm hover:border-stone-500 transition-colors">
             <div className="mb-4">
-              <img
-                src="/images/9C219E80-B070-43E2-9205-4C89E9973E4F.JPG"
-                alt="Stacey Soans — Human Resources"
-                className="w-full h-auto block rounded-sm mb-4"
-                style={{ objectFit: "contain", maxHeight: "380px" }}
-              />
               <span className="text-xs uppercase tracking-[0.2em] font-bold text-stone-500 block mb-1">
                 Pillar I
               </span>
@@ -51,14 +45,8 @@ export const HomePage: React.FC = () => {
           </div>
 
           {/* Pillar 2: Professional Golf */}
-          <div className="flex flex-col bg-white border border-stone-300 p-6 sm:p-8 rounded-sm shadow-sm hover:border-stone-400 transition-colors">
+          <div className="flex flex-col bg-white border border-stone-300 border-t-2 border-t-stone-900 p-6 sm:p-8 rounded-sm shadow-sm hover:border-stone-500 transition-colors">
             <div className="mb-4">
-              <img
-                src="/images/Stacey Golf.jpeg"
-                alt="Stacey Soans — Professional Golf"
-                className="w-full h-auto block rounded-sm mb-4"
-                style={{ objectFit: "contain", maxHeight: "380px" }}
-              />
               <span className="text-xs uppercase tracking-[0.2em] font-bold text-stone-500 block mb-1">
                 Pillar II
               </span>
@@ -78,14 +66,8 @@ export const HomePage: React.FC = () => {
           </div>
 
           {/* Pillar 3: Authorship & Publishing */}
-          <div className="flex flex-col bg-white border border-stone-300 p-6 sm:p-8 rounded-sm shadow-sm hover:border-stone-400 transition-colors">
+          <div className="flex flex-col bg-white border border-stone-300 border-t-2 border-t-stone-900 p-6 sm:p-8 rounded-sm shadow-sm hover:border-stone-500 transition-colors">
             <div className="mb-4">
-              <img
-                src="/images/DB340C27-DE01-4A28-953E-E56912833156.JPG"
-                alt="Stacey Soans — Author & Publishing"
-                className="w-full h-auto block rounded-sm mb-4"
-                style={{ objectFit: "contain", maxHeight: "380px" }}
-              />
               <span className="text-xs uppercase tracking-[0.2em] font-bold text-stone-500 block mb-1">
                 Pillar III
               </span>
@@ -105,14 +87,8 @@ export const HomePage: React.FC = () => {
           </div>
 
           {/* Pillar 4: Professional Modelling */}
-          <div className="flex flex-col bg-white border border-stone-300 p-6 sm:p-8 rounded-sm shadow-sm hover:border-stone-400 transition-colors">
+          <div className="flex flex-col bg-white border border-stone-300 border-t-2 border-t-stone-900 p-6 sm:p-8 rounded-sm shadow-sm hover:border-stone-500 transition-colors">
             <div className="mb-4">
-              <img
-                src="/images/Outdoor shot.jpeg"
-                alt="Stacey Soans — Professional Modelling"
-                className="w-full h-auto block rounded-sm mb-4"
-                style={{ objectFit: "contain", maxHeight: "380px" }}
-              />
               <span className="text-xs uppercase tracking-[0.2em] font-bold text-stone-500 block mb-1">
                 Pillar IV
               </span>

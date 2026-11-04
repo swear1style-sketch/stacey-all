@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Link } from "react-router-dom";
 import { Menu, X, ArrowRight } from "lucide-react";
+import SocialMediaIcons from "./SocialMediaIcons";
 
 const navItems = [
   { label: "About", path: "/about-stacey-soans" },
@@ -54,23 +55,23 @@ export const HeroSection: React.FC = () => {
         initial={{ opacity: 0, y: -20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, delay: 0.2 }}
-        className="relative z-20 flex items-center justify-between py-4 px-5 sm:py-6 sm:px-6 md:px-12"
+        className="relative z-20 flex items-center justify-between py-4 px-5 sm:py-6 sm:px-6 md:px-12 gap-4"
       >
         {/* Pill Box Brand Mark */}
-        <Link to="/">
+        <Link to="/" className="shrink-0">
           <motion.div
-            className="border border-white/40 px-4 sm:px-6 py-2 backdrop-blur-md bg-black/30 rounded-sm hover:border-[#f97316] transition-colors duration-300"
+            className="border border-white/40 px-3.5 sm:px-6 py-2 backdrop-blur-md bg-black/30 rounded-sm hover:border-[#f97316] transition-colors duration-300"
             whileHover={{ borderColor: "hsl(25 95% 55% / 0.8)", backgroundColor: "rgba(0,0,0,0.45)" }}
             transition={{ duration: 0.3 }}
           >
-            <span className="font-serif text-lg sm:text-xl tracking-[0.2em] text-white font-bold uppercase">
+            <span className="font-serif text-base sm:text-xl tracking-[0.2em] text-white font-bold uppercase">
               STACEY SOANS
             </span>
           </motion.div>
         </Link>
 
         {/* Desktop Nav Links */}
-        <div className="hidden lg:flex items-center gap-6 xl:gap-8">
+        <div className="hidden xl:flex items-center gap-5 2xl:gap-7">
           {navItems.map((item, i) => (
             <motion.div
               key={item.path}
@@ -89,14 +90,26 @@ export const HeroSection: React.FC = () => {
           ))}
         </div>
 
-        {/* Mobile Hamburger */}
-        <button
-          onClick={() => setMenuOpen(!menuOpen)}
-          className="lg:hidden p-2 text-white/95 hover:text-[#f97316] transition-colors border border-white/20 rounded-sm bg-black/30 backdrop-blur-md"
-          aria-label={menuOpen ? "Close menu" : "Open menu"}
-        >
-          {menuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
-        </button>
+        {/* Top Right: Social Media Icons & Mobile Hamburger */}
+        <div className="flex items-center gap-2 sm:gap-3.5 shrink-0">
+          {/* Subtle separator on desktop */}
+          <div className="hidden xl:block h-4 w-px bg-white/20 mr-1" />
+
+          {/* Social Media Icons */}
+          <SocialMediaIcons
+            className="flex items-center gap-1.5 sm:gap-2.5"
+            iconClassName="w-4 h-4 text-white/90 hover:text-[#f97316]"
+          />
+
+          {/* Mobile Hamburger */}
+          <button
+            onClick={() => setMenuOpen(!menuOpen)}
+            className="xl:hidden p-2 text-white/95 hover:text-[#f97316] transition-colors border border-white/20 rounded-sm bg-black/30 backdrop-blur-md ml-1"
+            aria-label={menuOpen ? "Close menu" : "Open menu"}
+          >
+            {menuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+          </button>
+        </div>
       </motion.nav>
 
       {/* Mobile Menu Overlay */}
@@ -107,7 +120,7 @@ export const HeroSection: React.FC = () => {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
             transition={{ duration: 0.3 }}
-            className="absolute top-20 left-0 right-0 z-30 lg:hidden bg-black/95 backdrop-blur-xl border-b border-white/10 shadow-2xl"
+            className="absolute top-20 left-0 right-0 z-30 xl:hidden bg-black/95 backdrop-blur-xl border-b border-white/10 shadow-2xl max-h-[85vh] overflow-y-auto"
           >
             <div className="flex flex-col py-4 px-6 space-y-2">
               <p className="text-[10px] tracking-[0.25em] text-[#f97316] uppercase pb-2 border-b border-white/10 font-serif">
@@ -129,6 +142,18 @@ export const HeroSection: React.FC = () => {
                   </Link>
                 </motion.div>
               ))}
+
+              {/* Social Icons Inside Mobile Menu Drawer */}
+              <div className="pt-4 mt-2 border-t border-white/10">
+                <p className="text-[10px] tracking-[0.2em] text-stone-400 uppercase font-serif mb-2.5">
+                  Official Profiles
+                </p>
+                <SocialMediaIcons
+                  className="flex items-center gap-4 py-1"
+                  iconClassName="w-4 h-4 text-white/90 hover:text-[#f97316]"
+                  showLabels={true}
+                />
+              </div>
             </div>
           </motion.div>
         )}
