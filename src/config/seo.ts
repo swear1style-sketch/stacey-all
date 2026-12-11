@@ -21,13 +21,13 @@ export interface PageSEOConfig {
 }
 
 export const SITE_CONFIG = {
-  siteUrl: "https://staceysoans.org",
+  siteUrl: "https://www.staceysoans.org",
   siteName: "Stacey Soans Digital Encyclopedia & Media Archive",
   tagline:
     "A Comprehensive Digital Resource on Stacey Soans, Her Professional Work, Publications & Media",
   personName: "Stacey Soans",
-  personId: "https://staceysoans.org/#stacey-soans",
-  websiteId: "https://staceysoans.org/#website",
+  personId: "https://www.staceysoans.org/#stacey-soans",
+  websiteId: "https://www.staceysoans.org/#website",
   creatorOrgId: "https://www.vectoraslab.com/#organization",
   creatorOrgName: "Vectoras Lab",
   creatorOrgUrl: "https://www.vectoraslab.com",
