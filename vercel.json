@@ -1,4 +1,84 @@
 {
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "www.staceysoans.org" }],
+      "destination": "https://staceysoans.org/$1",
+      "statusCode": 301
+    },
+    {
+      "source": "/who-is-stacey-soans",
+      "destination": "/about-stacey-soans",
+      "statusCode": 301
+    },
+    {
+      "source": "/who-is-stacey-soans/",
+      "destination": "/about-stacey-soans",
+      "statusCode": 301
+    },
+    {
+      "source": "/my-mission",
+      "destination": "/about-stacey-soans",
+      "statusCode": 301
+    },
+    {
+      "source": "/my-mission/",
+      "destination": "/about-stacey-soans",
+      "statusCode": 301
+    },
+    {
+      "source": "/golf-author",
+      "destination": "/professional-golf",
+      "statusCode": 301
+    },
+    {
+      "source": "/golf-author/",
+      "destination": "/professional-golf",
+      "statusCode": 301
+    },
+    {
+      "source": "/modelling",
+      "destination": "/professional-modelling",
+      "statusCode": 301
+    },
+    {
+      "source": "/modelling/",
+      "destination": "/professional-modelling",
+      "statusCode": 301
+    },
+    {
+      "source": "/publications",
+      "destination": "/publications-press",
+      "statusCode": 301
+    },
+    {
+      "source": "/publications/",
+      "destination": "/publications-press",
+      "statusCode": 301
+    },
+    {
+      "source": "/legal-representation-and-notice",
+      "destination": "/legal",
+      "statusCode": 301
+    },
+    {
+      "source": "/legal-representation-and-notice/",
+      "destination": "/legal",
+      "statusCode": 301
+    },
+    {
+      "source": "/lawyers",
+      "destination": "/legal",
+      "statusCode": 301
+    },
+    {
+      "source": "/lawyers/",
+      "destination": "/legal",
+      "statusCode": 301
+    }
+  ],
   "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }],
   "headers": [
     {
@@ -17,7 +97,7 @@
       ]
     },
     {
-      "source": "/og-image.jpg",
+      "source": "/images/(.*)",
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=86400" }
       ]
