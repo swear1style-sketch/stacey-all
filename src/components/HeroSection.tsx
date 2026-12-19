@@ -40,7 +40,7 @@ export const HeroSection: React.FC = () => {
       >
         <img
           src="/images/Outdoor shot.jpeg"
-          alt="Stacey Soans of Toronto, Canada"
+          alt="Stacey Soans, Toronto-based Human Resources Business Partner, professional golfer and author"
           className="h-full w-full object-cover object-[center_25%] opacity-90"
           loading="eager"
           fetchPriority="high"

@@ -18,6 +18,54 @@ const archiveDirectoryLinks = [
   { name: "Legal", path: "/legal" },
 ];
 
+const contextualLinks: Record<string, Array<{ text: string; to: string }>> = {
+  "/about-stacey-soans": [
+    { text: "Stacey Soans, Human Resources Business Partner", to: "/stacey-soans-human-resources-business-partner" },
+    { text: "Stacey Soans, professional golfer and golf writer", to: "/stacey-soans-professional-golfer-golf-writer" },
+    { text: "Stacey Soans, author of Fairways and Femininity", to: "/stacey-soans-author-fairways-and-femininity" },
+  ],
+  "/human-resources": [
+    { text: "Biography and professional background of Stacey Soans", to: "/stacey-soans-biography-professional-background" },
+    { text: "Get in touch with Stacey Soans", to: "/stacey-soans-contact-inquiries" },
+    { text: "Stacey Soans publications and press", to: "/stacey-soans-publications-media-press" },
+  ],
+  "/professional-golf": [
+    { text: "Fairways and Femininity, the book by Stacey Soans", to: "/stacey-soans-author-fairways-and-femininity" },
+    { text: "Golf photographs in the Stacey Soans media archive", to: "/stacey-soans-digital-encyclopedia-media-archive" },
+    { text: "About Stacey Soans of Toronto, Canada", to: "/about-stacey-soans-toronto-canada" },
+  ],
+  "/author-publishing": [
+    { text: "Stacey Soans, professional golfer and golf writer", to: "/stacey-soans-professional-golfer-golf-writer" },
+    { text: "Press and media coverage of Stacey Soans", to: "/stacey-soans-publications-media-press" },
+    { text: "Biography of Stacey Soans", to: "/stacey-soans-biography-professional-background" },
+  ],
+  "/professional-modelling": [
+    { text: "Stacey Soans digital media archive", to: "/stacey-soans-digital-encyclopedia-media-archive" },
+    { text: "Modelling inquiries and contact", to: "/stacey-soans-contact-inquiries" },
+    { text: "About Stacey Soans of Toronto, Canada", to: "/about-stacey-soans-toronto-canada" },
+  ],
+  "/publications-press": [
+    { text: "Stacey Soans, author and publishing work", to: "/stacey-soans-author-fairways-and-femininity" },
+    { text: "Stacey Soans digital encyclopedia and media archive", to: "/stacey-soans-digital-encyclopedia-media-archive" },
+    { text: "Stacey Soans, professional golfer and golf writer", to: "/stacey-soans-professional-golfer-golf-writer" },
+  ],
+  "/media-archive": [
+    { text: "Stacey Soans, professional model in Toronto", to: "/stacey-soans-professional-model-toronto" },
+    { text: "Stacey Soans publications and press features", to: "/stacey-soans-publications-media-press" },
+    { text: "Biography and professional background", to: "/stacey-soans-biography-professional-background" },
+  ],
+  "/contact": [
+    { text: "Stacey Soans, Human Resources Business Partner", to: "/stacey-soans-human-resources-business-partner" },
+    { text: "Legal representation and notice", to: "/stacey-soans-legal-representation-and-notice" },
+    { text: "About Stacey Soans of Toronto, Canada", to: "/about-stacey-soans-toronto-canada" },
+  ],
+  "/legal": [
+    { text: "Contact and inquiries for Stacey Soans", to: "/stacey-soans-contact-inquiries" },
+    { text: "Biography and professional background", to: "/stacey-soans-biography-professional-background" },
+    { text: "Stacey Soans digital encyclopedia and media archive", to: "/stacey-soans-digital-encyclopedia-media-archive" },
+  ],
+};
+
 interface PageLayoutProps {
   children: React.ReactNode;
 }
@@ -63,6 +111,26 @@ export const PageLayout: React.FC<PageLayoutProps> = ({ children }) => {
         )}
 
         {children}
+
+        {!isHomePage && contextualLinks[seoConfig.path] && (
+          <section
+            aria-label="Related reading"
+            className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pb-6"
+          >
+            <p className="text-xs uppercase tracking-[0.2em] font-bold text-stone-500 mb-3">
+              Related reading
+            </p>
+            <ul className="list-disc pl-5 space-y-1.5 text-sm sm:text-base text-stone-800">
+              {contextualLinks[seoConfig.path].map((l) => (
+                <li key={l.to}>
+                  <Link to={l.to} className="underline underline-offset-4 hover:text-stone-950">
+                    {l.text}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         {!isHomePage && (
           <aside

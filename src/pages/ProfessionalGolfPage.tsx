@@ -19,7 +19,7 @@ export const ProfessionalGolfPage: React.FC = () => {
           <div className="max-w-md mx-auto">
             <img
               src="/images/Stacey Golf.jpeg"
-              alt="Stacey Soans of Toronto, Canada — Professional Golf"
+              alt="Stacey Soans, professional golfer and golf writer from Toronto, Canada"
               className="w-full h-auto block rounded-sm shadow-sm"
               style={{ objectFit: "contain", maxHeight: "700px" }}
             />

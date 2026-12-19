@@ -19,7 +19,7 @@ export const ProfessionalModellingPage: React.FC = () => {
           <div className="max-w-md mx-auto">
             <img
               src="/images/Outdoor shot.jpeg"
-              alt="Stacey Soans of Toronto, Canada — Professional Modelling"
+              alt="Stacey Soans, professional model in Toronto, Canada — editorial portrait"
               className="w-full h-auto block rounded-sm shadow-sm"
               style={{ objectFit: "contain", maxHeight: "700px" }}
             />
@@ -84,7 +84,7 @@ export const ProfessionalModellingPage: React.FC = () => {
               <div className="bg-stone-50 p-3 border border-stone-200 rounded-sm">
                 <img
                   src="/images/IMG_8755.jpg"
-                  alt="Stacey Soans editorial portrait"
+                  alt="Stacey Soans editorial portrait — professional model portfolio, Toronto"
                   className="w-full h-auto block rounded-sm shadow-sm"
                   style={{ objectFit: "contain" }}
                 />
@@ -92,7 +92,7 @@ export const ProfessionalModellingPage: React.FC = () => {
               <div className="bg-stone-50 p-3 border border-stone-200 rounded-sm">
                 <img
                   src="/images/IMG_8741.JPG"
-                  alt="Stacey Soans portrait shot"
+                  alt="Stacey Soans portrait photograph — professional modelling portfolio"
                   className="w-full h-auto block rounded-sm shadow-sm"
                   style={{ objectFit: "contain" }}
                 />
@@ -100,7 +100,7 @@ export const ProfessionalModellingPage: React.FC = () => {
               <div className="bg-stone-50 p-3 border border-stone-200 rounded-sm">
                 <img
                   src="/images/Stacey- Digitals.JPG"
-                  alt="Stacey Soans digitals"
+                  alt="Stacey Soans model digitals (natural, unretouched test shots) — Toronto"
                   className="w-full h-auto block rounded-sm shadow-sm"
                   style={{ objectFit: "contain" }}
                 />
@@ -108,7 +108,7 @@ export const ProfessionalModellingPage: React.FC = () => {
               <div className="bg-stone-50 p-3 border border-stone-200 rounded-sm">
                 <img
                   src="/images/Digitals .jpeg"
-                  alt="Stacey Soans digital portfolio"
+                  alt="Stacey Soans digital portfolio image — professional model, Toronto"
                   className="w-full h-auto block rounded-sm shadow-sm"
                   style={{ objectFit: "contain" }}
                 />

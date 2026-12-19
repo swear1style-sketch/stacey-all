@@ -38,7 +38,7 @@ export const MediaArchivePage: React.FC = () => {
               <div className="max-w-md mx-auto bg-stone-100 p-3 border border-stone-200 rounded-sm">
                 <img
                   src="/images/Stacey Golf.jpeg"
-                  alt="Stacey Soans professional golf media"
+                  alt="Stacey Soans professional golf photograph — media archive"
                   className="w-full h-auto block rounded-sm shadow-sm"
                   style={{ objectFit: "contain", maxHeight: "600px" }}
                 />
@@ -57,7 +57,7 @@ export const MediaArchivePage: React.FC = () => {
               <div className="bg-stone-100 p-2 border border-stone-200 rounded-sm">
                 <img
                   src="/images/Outdoor shot.jpeg"
-                  alt="Stacey Soans fashion media"
+                  alt="Stacey Soans fashion photograph — modelling media archive"
                   className="w-full h-auto block rounded-sm shadow-sm"
                   style={{ objectFit: "contain" }}
                 />
@@ -65,7 +65,7 @@ export const MediaArchivePage: React.FC = () => {
               <div className="bg-stone-100 p-2 border border-stone-200 rounded-sm">
                 <img
                   src="/images/IMG_8755.jpg"
-                  alt="Stacey Soans editorial media"
+                  alt="Stacey Soans editorial photograph — media archive"
                   className="w-full h-auto block rounded-sm shadow-sm"
                   style={{ objectFit: "contain" }}
                 />
@@ -73,7 +73,7 @@ export const MediaArchivePage: React.FC = () => {
               <div className="bg-stone-100 p-2 border border-stone-200 rounded-sm">
                 <img
                   src="/images/IMG_8741.JPG"
-                  alt="Stacey Soans beauty media"
+                  alt="Stacey Soans beauty photograph — media archive"
                   className="w-full h-auto block rounded-sm shadow-sm"
                   style={{ objectFit: "contain" }}
                 />
@@ -92,7 +92,7 @@ export const MediaArchivePage: React.FC = () => {
               <div className="max-w-md mx-auto bg-stone-100 p-3 border border-stone-200 rounded-sm">
                 <img
                   src="/images/DB340C27-DE01-4A28-953E-E56912833156.JPG"
-                  alt="Stacey Soans publishing media"
+                  alt="Stacey Soans publishing and author photograph — media archive"
                   className="w-full h-auto block rounded-sm shadow-sm"
                   style={{ objectFit: "contain", maxHeight: "600px" }}
                 />
@@ -111,7 +111,7 @@ export const MediaArchivePage: React.FC = () => {
               <div className="max-w-md mx-auto bg-stone-100 p-3 border border-stone-200 rounded-sm">
                 <img
                   src="/images/9C219E80-B070-43E2-9205-4C89E9973E4F.JPG"
-                  alt="Stacey Soans professional career archive"
+                  alt="Stacey Soans professional career photograph — digital encyclopedia archive"
                   className="w-full h-auto block rounded-sm shadow-sm"
                   style={{ objectFit: "contain", maxHeight: "600px" }}
                 />

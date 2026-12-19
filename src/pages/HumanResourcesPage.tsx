@@ -19,7 +19,7 @@ export const HumanResourcesPage: React.FC = () => {
           <div className="max-w-md mx-auto">
             <img
               src="/images/9C219E80-B070-43E2-9205-4C89E9973E4F.JPG"
-              alt="Stacey Soans of Toronto, Canada — Human Resources"
+              alt="Stacey Soans, Human Resources Business Partner in Toronto, Canada"
               className="w-full h-auto block rounded-sm shadow-sm"
               style={{ objectFit: "contain", maxHeight: "650px" }}
             />

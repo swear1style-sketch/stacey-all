@@ -19,7 +19,7 @@ export const PublicationsPressPage: React.FC = () => {
           <div className="max-w-md mx-auto">
             <img
               src="/images/DB340C27-DE01-4A28-953E-E56912833156.JPG"
-              alt="Stacey Soans of Toronto, Canada — Publications & Press"
+              alt="Stacey Soans of Toronto, Canada — publications, press features and media coverage"
               className="w-full h-auto block rounded-sm shadow-sm"
               style={{ objectFit: "contain", maxHeight: "650px" }}
             />

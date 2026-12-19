@@ -19,7 +19,7 @@ export const AboutPage: React.FC = () => {
           <div className="max-w-md mx-auto">
             <img
               src="/images/IMG_8663.JPG"
-              alt="Stacey Soans of Toronto, Canada"
+              alt="Stacey Soans of Toronto, Canada — biography and professional background portrait"
               className="w-full h-auto block rounded-sm shadow-sm"
               style={{ objectFit: "contain", maxHeight: "650px" }}
             />
