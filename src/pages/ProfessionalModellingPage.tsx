@@ -100,7 +100,7 @@ export const ProfessionalModellingPage: React.FC = () => {
               <div className="bg-stone-50 p-3 border border-stone-200 rounded-sm">
                 <img
                   src="/images/Stacey- Digitals.JPG"
-                  alt="Stacey Soans model digitals (natural, unretouched test shots) — Toronto"
+                  alt="Stacey Soans model digitals — professional modelling portfolio, Toronto"
                   className="w-full h-auto block rounded-sm shadow-sm"
                   style={{ objectFit: "contain" }}
                 />
